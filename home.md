@@ -7,4 +7,6 @@ Welcome to the RadHatter wiki!
 # Explanations
 # Reference
 
+[Test Page](_test)
+
 [The documentation system](https://documentation.divio.com/)
