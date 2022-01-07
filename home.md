@@ -1,6 +1,10 @@
-# Home
+# Rad Hatter
 
 Welcome to the RadHatter wiki!
 
-- [Tutorials](Tutorials)
-- [How-to Guides](How to Guides)
+# Tutorials
+# How-to Guides
+# Explanations
+# Reference
+
+[The documentation system](https://documentation.divio.com/)
