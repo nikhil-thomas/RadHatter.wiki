@@ -1,3 +1,3 @@
 Welcome to the RadHatter wiki!
 
-- [Tutorials](tutorials)
+- [Tutorials](Tutorials)
